@@ -1,0 +1,18 @@
+{
+  "name": "pkmi-bot",
+  "version": "1.0.0",
+  "private": false,
+  "description": "PKMI BOT: Discord community safety, moderation, AFK and server builder.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "check": "node --check index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1"
+  }
+}
